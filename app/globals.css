@@ -1,0 +1,208 @@
+:root {
+  color-scheme: light;
+  font-family: 'Noto Sans Devanagari', system-ui, sans-serif;
+  background: radial-gradient(circle at top, #fdf5e6, #f7eacd);
+  color: #1f1b16;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 2rem;
+}
+
+main {
+  max-width: 960px;
+  width: 100%;
+  background: rgba(255, 255, 255, 0.9);
+  border-radius: 24px;
+  padding: 3rem;
+  box-shadow: 0 30px 80px rgba(31, 27, 22, 0.18);
+}
+
+a {
+  color: inherit;
+}
+
+button {
+  font: inherit;
+}
+
+.hero {
+  display: grid;
+  gap: 1.5rem;
+}
+
+.hero .eyebrow {
+  font-size: 0.95rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: #b38c4d;
+  font-weight: 600;
+}
+
+h1 {
+  font-size: clamp(2.5rem, 5vw, 3.25rem);
+  line-height: 1.1;
+  color: #2a1f12;
+}
+
+.lead {
+  font-size: 1.1rem;
+  line-height: 1.8;
+  color: #46362b;
+}
+
+.cta-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  align-items: center;
+  margin-top: 1rem;
+}
+
+.download-button {
+  padding: 0.9rem 1.6rem;
+  background: linear-gradient(135deg, #f0c27b, #e0a85a);
+  border: none;
+  color: #1f1408;
+  border-radius: 999px;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  cursor: pointer;
+  box-shadow: 0 10px 25px rgba(224, 168, 90, 0.35);
+  transition: transform 0.2s ease, box-shadow 0.2s ease, filter 0.2s ease;
+}
+
+.download-button:hover {
+  transform: translateY(-2px) scale(1.01);
+  box-shadow: 0 12px 28px rgba(224, 168, 90, 0.45);
+  filter: brightness(1.05);
+}
+
+.note {
+  font-size: 0.95rem;
+  color: #86643c;
+}
+
+.grid.three {
+  margin-top: 3rem;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1.5rem;
+}
+
+.card {
+  background: rgba(255, 250, 240, 0.95);
+  border-radius: 18px;
+  padding: 1.6rem;
+  border: 1px solid rgba(209, 178, 116, 0.3);
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.6);
+}
+
+.card h2 {
+  font-size: 1.4rem;
+  margin-bottom: 0.75rem;
+  color: #704b22;
+}
+
+.card p {
+  color: #4f3b2b;
+  line-height: 1.6;
+}
+
+.chapter {
+  margin-top: 3.5rem;
+  display: grid;
+  gap: 1.5rem;
+}
+
+.chapter header p {
+  color: #3c2a1d;
+  line-height: 1.7;
+}
+
+.pillars {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1.5rem;
+}
+
+.pillars div {
+  background: rgba(255, 255, 255, 0.85);
+  border: 1px solid rgba(191, 152, 90, 0.3);
+  border-radius: 16px;
+  padding: 1.4rem;
+}
+
+.pillars h3 {
+  font-size: 1.2rem;
+  margin-bottom: 0.5rem;
+  color: #6e4621;
+}
+
+.pillars p {
+  line-height: 1.6;
+  color: #443225;
+}
+
+.affirmations {
+  margin-top: 3rem;
+  padding: 2rem;
+  border-radius: 18px;
+  background: linear-gradient(135deg, rgba(255, 248, 232, 0.9), rgba(244, 225, 197, 0.9));
+}
+
+.affirmations h2 {
+  font-size: 1.6rem;
+  margin-bottom: 1rem;
+  color: #6b4b26;
+}
+
+.affirmations ul {
+  display: grid;
+  gap: 0.75rem;
+  list-style: none;
+}
+
+.affirmations li {
+  padding: 0.9rem 1.1rem;
+  border-left: 4px solid #d8b262;
+  background: rgba(255, 255, 255, 0.7);
+  border-radius: 12px;
+  color: #3a291d;
+  line-height: 1.5;
+}
+
+.footer {
+  margin-top: 3rem;
+  text-align: center;
+  color: #937149;
+  font-size: 0.95rem;
+}
+
+@media (max-width: 768px) {
+  body {
+    padding: 1.5rem;
+  }
+
+  main {
+    padding: 2rem;
+  }
+
+  .cta-row {
+    align-items: stretch;
+  }
+
+  .note {
+    font-size: 0.85rem;
+  }
+}
